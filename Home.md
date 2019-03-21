@@ -13,4 +13,4 @@ Initial notes and scripts were prepared by [Jaime Castrellon](https://github.com
 * Python 3.xx
 * [denoiser](https://github.com/arielletambini/denoiser)
 * [pydeface](https://github.com/poldracklab/pydeface)
-* [dcm2nii (C++) or dicm2nii (Matlab) ](https://www.nitrc.org/projects/dcm2nii/)
+* [dcm2nii (C++)](https://www.nitrc.org/projects/dcm2nii/) or dicm2nii (Matlab) 
