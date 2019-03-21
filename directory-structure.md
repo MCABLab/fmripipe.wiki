@@ -31,8 +31,8 @@ Samanez-Larkin
 	  |_____Notes
 	  |	  |_____acquisition_protocol
 	  |
-|	  |_____Scripts
-|		  |_____bids_prep_scripts
+	  |_____Scripts
+		  |_____bids_prep_scripts
 		  |_____bids_to_fsl_events
 		  |_____cluster_fmriprep
 		  |_____cluster_fsl
