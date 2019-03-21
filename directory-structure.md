@@ -1,0 +1,1 @@
+Notes on directory structure go here.
