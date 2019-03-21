@@ -1,5 +1,5 @@
 Welcome to the fmripipe wiki! Here we document current lab practices for preprocessing fMRI data.
-Initial notes and scripts were prepared by [Jaime Castrellon](https://github.com/jcastrel) and repository was created based on his work by [Kendra Seaman](https://github.com/klsea).
+Initial notes and scripts were prepared by @jcastrel [Jaime Castrellon](https://github.com/jcastrel) and repository was created based on his work by [Kendra Seaman](https://github.com/klsea).
 
 ## Preprocessing Pipeline steps:
 1. [Convert](https://github.com/MCABLab/fmripipe/wiki/bids) raw files into BIDS format.
