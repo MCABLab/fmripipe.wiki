@@ -9,7 +9,7 @@ Initial notes and scripts were prepared by [Jaime Castrellon](https://github.com
 5. [Mask brain data](https://github.com/MCABLab/fmripipe/wiki/brain-mask) (**mask_preproc_data.sh**).
 
 ## Requirements:
-* Access to the BIAC Cluster
+* Access to the [BIAC Cluster](https://wiki.biac.duke.edu/biac:cluster)
 * Python 3.xx
 * [denoiser](https://github.com/arielletambini/denoiser)
 * [pydeface](https://github.com/poldracklab/pydeface)
