@@ -1,5 +1,5 @@
 MCAB Lab Directories on the BIAC Server should be setup in a consistent manner. This will facilitate scripting.
-    ```
+```
 Samanez-Larkin
 |_____<project_name.01>
 	  |_____Analysis
@@ -41,4 +41,4 @@ Samanez-Larkin
 		  |_____mask_preproc_data
 		  |_____tasks
 	  |_____Stimuli
-    ```
+```
