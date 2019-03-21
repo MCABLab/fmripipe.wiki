@@ -11,6 +11,6 @@ Initial notes and scripts were prepared by [Jaime Castrellon](https://github.com
 ## Requirements:
 * Access to the BIAC Cluster
 * Python 3.xx
-* denoiser (https://github.com/arielletambini/denoiser)
-* pydeface (https://github.com/poldracklab/pydeface)
-* dcm2nii (C++) or dicm2nii (Matlab) 
+* [denoiser](https://github.com/arielletambini/denoiser)
+* [pydeface](https://github.com/poldracklab/pydeface)
+* [dcm2nii (C++) or dicm2nii (Matlab) ](https://www.nitrc.org/projects/dcm2nii/)
