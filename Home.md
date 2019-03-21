@@ -2,7 +2,7 @@ Welcome to the fmripipe wiki! Here we document current lab practices for preproc
 Initial notes and scripts were prepared by [Jaime Castrellon](https://github.com/jcastrel) and repository was created based on his work by [Kendra Seaman](https://github.com/klsea).
 
 ## Preprocessing Pipeline steps:
-1. [Convert](https://github.com/MCABLab/fmripipe/wiki/bids) raw files into BIDS format.
+1. [Convert](https://github.com/MCABLab/fmripipe/wiki/bids-conversion) raw files into BIDS format.
 2. Run [MRIQC](https://github.com/MCABLab/fmripipe/wiki/MRIQC) (**mriqc.sh** and **submit_mriqc.sh**).
 3. Run [fMRIPrep](https://github.com/MCABLab/fmripipe/wiki/fmriprep) with freesurfer (**fmriprep_with_fs.sh** and **submit_fmriprep_with_fs.sh**) or without freesurfer (**fmriprep.sh** and **submit_fmriprep.sh**).
 4. Run [denoiser](https://github.com/MCABLab/fmripipe/wiki/denoiser) (**denoise.sh** and **denoise_single.sh**).
