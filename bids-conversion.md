@@ -7,3 +7,6 @@ Latest dcm2niix version appears to have a flag for BIDS conversion - https://www
 * [Kendra's code](https://github.com/klsea/DICOM2BIDS)
 * [Jaime's code](https://github.com/jcastrel/bids_prep_scripts)
 * ?? Mikella ??
+
+## Notes on event files:
+* Make sure timing is in seconds 
