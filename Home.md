@@ -3,6 +3,7 @@ Initial notes and scripts were prepared by [Jaime Castrellon](https://github.com
 
 ## Preprocessing Pipeline steps:
 1. [Convert](https://github.com/MCABLab/fmripipe/wiki/bids-conversion) raw files into BIDS format.
+     * Don't for get to run [pydeface](https://github.com/poldracklab/pydeface) to anonymize your data.
 2. Run [MRIQC](https://github.com/MCABLab/fmripipe/wiki/MRIQC) (**mriqc.sh** and **submit_mriqc.sh**).
 3. Run [fMRIPrep](https://github.com/MCABLab/fmripipe/wiki/fmriprep) with freesurfer (**fmriprep_with_fs.sh** and **submit_fmriprep_with_fs.sh**) or without freesurfer (**fmriprep.sh** and **submit_fmriprep.sh**).
 4. Run [denoiser](https://github.com/MCABLab/fmripipe/wiki/denoiser) (**denoise.sh** and **denoise_single.sh**).
