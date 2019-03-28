@@ -10,8 +10,7 @@
      * func - preprocessed data and confounds file for later stages of processing
      * log - crash logs to help diagnose problems.
 ### Usage
-* 
-* 
+* Run this script _after_ data is in BIDS format. 
 ### Lines to update
-* 
-*
+* In **submit_fmriprep**, update with your subject IDs (line 4) and the index of these subject IDs (line 6). 
+* You _may_ need to add the absolute path to the **fmriprep.sh** file for your study (line 11; e.g. "/mnt/munin3/agerl.01/Scripts/cluster_fmriprep/fmriprep.sh" instead of "fmriprep.sh")
