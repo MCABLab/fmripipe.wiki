@@ -14,3 +14,5 @@
 ### Lines to update
 * In **submit_fmriprep**, update with your subject IDs (line 4) and the index of these subject IDs (line 6). 
 * You _may_ need to add the absolute path to the **fmriprep.sh** file for your study (line 11; e.g. "/mnt/munin3/$EXPERIMENT/Scripts/cluster_fmriprep/fmriprep.sh" instead of "fmriprep.sh")
+### Notes
+* If you need to rerun a participant, make sure to delete their working directory in the larger directory (e.g. **fmriprep_wf/single_subject_001_wf** in your work directory (set in line 75 of **fmriprep.sh**)
