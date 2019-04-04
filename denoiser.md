@@ -10,7 +10,7 @@ This script creates a folder for each participant. Within that folder it outputs
 * a "cleaned" file for each run, and
 * a folder for each run containing the visualizations of nuisance signals for that run.
 ### Usage
-* Create a separate deonise folder under 'Data/MRI_Data/derivatives' for your study..
+* Create a separate deonise folder under 'Data/MRI_Data/' for your study..
 * Make sure [denoiser](https://github.com/arielletambini/denoiser) program is installed _within_ the denoise folder.
 * Run this script _after_ fMRIPrep. Make sure output of fMRIPrep is in 'Data/MRI_Data/derivatives/fmriprep'.
 ### Lines to update (in **desonise.sh**)
