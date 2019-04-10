@@ -26,8 +26,8 @@ This script creates a folder for each participant. Within that folder it outputs
 * The "new" version of the denoiser uses an "old" version of nistats. 
     * Uninstall the "new" version of nistats at command line 
 
-    ```pip uninstall nistats```
+      ```pip uninstall nistats```
     * Install "old" version of nistats at command line 
 
-    ```pip install nistats==0.0.1a0```
+      ```pip install nistats==0.0.1a0```
 
