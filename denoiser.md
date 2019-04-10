@@ -23,6 +23,7 @@ This script creates a folder for each participant. Within that folder it outputs
 * **desonise_single.sh** can be run on single participants
 ### Notes for running on your machine
 * Before running, make sure to install all the dependencies (these are listed in the **requirements.txt** document) using pip install.
+    
     ```pip install <library>```
 * The "new" version of the denoiser uses an "old" version of nistats. 
     * Uninstall the "new" version of nistats at command line 
