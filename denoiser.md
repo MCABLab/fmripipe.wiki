@@ -31,3 +31,4 @@ This script creates a folder for each participant. Within that folder it outputs
 
       ```pip install nistats==0.0.1a0```
 
+### Notes for running on the cluster (TBD)
