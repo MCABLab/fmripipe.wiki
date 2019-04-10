@@ -25,7 +25,7 @@ This script creates a folder for each participant. Within that folder it outputs
 * Before running, make sure to install all the dependencies (these are listed in the **requirements.txt** document) using pip install.
 * The "new" version of the denoiser uses an "old" version of nistats. 
     * Uninstall the "new" version of nistats at command line 
-```pip uninstall nistats```
+    ```pip uninstall nistats```
     * Install "old" version of nistats at command line 
-```pip install nistats==0.0.1a0```
+    ```pip install nistats==0.0.1a0```
 
