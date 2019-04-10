@@ -13,6 +13,7 @@ This script creates a folder for each participant. Within that folder it outputs
 * Create a separate deonise folder under 'Data/MRI_Data/' for your study..
 * Make sure [denoiser](https://github.com/arielletambini/denoiser) program is installed _within_ the denoise folder.
 * Run this script _after_ fMRIPrep. Make sure output of fMRIPrep is in 'Data/MRI_Data/derivatives/fmriprep'.
+* See below for notes on running on your machine vs. the cluster.
 ### Lines to update (in **desonise.sh**)
 * Update the STUDY_DIR and HOME_DIR (lines 13 &14) for your study.
 * Update the task name (line 19) to be consistent with the task name used in BIDS format (e.g. x in task-x of BIDS format file name) for your study.
@@ -20,3 +21,10 @@ This script creates a folder for each participant. Within that folder it outputs
 * Change the nuisance parameters (line 31) if desired.
 ### Alternatives
 * **desonise_single.sh** can be run on single participants
+### Notes for running on your machine
+* Before running, make sure to install all the dependencies (these are listed in the **requirements.txt** document) using pip install.
+* The "new" version of the denoiser uses an "old" version of nistats. 
+    * Uninstall the "new" version of nistats at command line 
+`pip uninstall nistats`
+    * Install "old" version of nistats at command line (pip install nistats==0.0.1a0)
+
