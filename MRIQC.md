@@ -14,3 +14,4 @@
 * In **submit_mriqc.sh**, update with your subject IDS (line 4) and the index of these subject IDs (line 7)
 * Update the path to the **mriqc.sh** script for your study (line 11; e.g. "/mnt/munin3/${EXPERIMENT}/Scripts/cluster_mriqc/mriqc.sh")
 ### Notes
+* Jaime's ratings scripts???
